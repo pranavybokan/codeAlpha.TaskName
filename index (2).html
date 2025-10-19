@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Paranav Bokan - Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;900&display=swap" rel="stylesheet"/>
+  <style>
+    body {
+      font-family: "Space Grotesk", sans-serif;
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-[#0f172a] text-white">
+  
+  <!-- Navbar -->
+  <header class="fixed top-0 w-full z-50 bg-[#111a22]/90 backdrop-blur-md border-b border-[#233648]">
+    <div class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
+      <h2 class="text-xl font-bold tracking-tight">Pranav Bokan</h2>
+      
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex space-x-8">
+        <a href="#about" class="hover:text-[#1380ec]">About</a>
+        <a href="#projects" class="hover:text-[#1380ec]">Projects</a>
+        <a href="#skills" class="hover:text-[#1380ec]">Skills</a>
+        <a href="#contact" class="hover:text-[#1380ec]">Contact</a>
+      </nav>
+      
+      <!-- CTA -->
+      <div class="hidden md:flex gap-3">
+        <a href="#contact" class="bg-[#1380ec] hover:bg-[#0f6adf] px-4 py-2 rounded-lg font-bold transition">Get in Touch</a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div id="mobile-menu" class="hidden flex-col bg-[#111a22] px-6 pb-4 md:hidden">
+      <a href="#about" class="py-2 hover:text-[#1380ec]">About</a>
+      <a href="#projects" class="py-2 hover:text-[#1380ec]">Projects</a>
+      <a href="#skills" class="py-2 hover:text-[#1380ec]">Skills</a>
+      <a href="#contact" class="py-2 hover:text-[#1380ec]">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="about" class="min-h-screen flex flex-col md:flex-row items-center justify-center gap-10 px-6 pt-32">
+    <img src="https://media.licdn.com/dms/image/v2/D4D35AQHd08WN60JPBQ/profile-framedphoto-shrink_400_400/profile-framedphoto-shrink_400_400/0/1736414830795?e=1759989600&v=beta&t=IIIoCmNjgbWzw2XMeNDWaytWWXGeY-JhAiomSygeAzk"
+      alt="Pranav Bokan" class="w-56 h-56 rounded-full border-4 border-[#1380ec] shadow-lg"/>
+
+    <div class="text-center md:text-left space-y-4">
+      <h1 class="text-4xl md:text-5xl font-black">Pranav Bokan</h1>
+      <h2 class="text-lg text-[#92adc9]">2nd year B.Tech CSE AI/DS, Pimpri Chinchwad University, Pune</h2>
+      <div class="flex justify-center md:justify-start gap-4">
+        <a href="#projects" class="bg-[#1380ec] hover:bg-[#0f6adf] px-5 py-2 rounded-lg font-bold transition">View My Work</a>
+        <a href="#contact" class="bg-[#233648] hover:bg-[#2d4a63] px-5 py-2 rounded-lg font-bold transition">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-20 px-6 bg-[#1a2633]">
+    <h2 class="text-3xl font-bold text-center mb-10">Projects</h2>
+    <div class="grid gap-8 md:grid-cols-3">
+      <div class="bg-[#233648]/60 backdrop-blur-lg rounded-lg p-6 hover:scale-105 transition">
+        <h3 class="text-xl font-bold mb-2">Project One</h3>
+        <p class="text-[#92adc9] mb-4">Brief description about project one.</p>
+        <a href="#" class="text-[#1380ec] font-medium">View Project</a>
+      </div>
+      <div class="bg-[#233648]/60 backdrop-blur-lg rounded-lg p-6 hover:scale-105 transition">
+        <h3 class="text-xl font-bold mb-2">Project Two</h3>
+        <p class="text-[#92adc9] mb-4">Brief description about project two.</p>
+        <a href="#" class="text-[#1380ec] font-medium">View Project</a>
+      </div>
+      <div class="bg-[#233648]/60 backdrop-blur-lg rounded-lg p-6 hover:scale-105 transition">
+        <h3 class="text-xl font-bold mb-2">Project Three</h3>
+        <p class="text-[#92adc9] mb-4">Brief description about project three.</p>
+        <a href="#" class="text-[#1380ec] font-medium">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-20 px-6">
+    <h2 class="text-3xl font-bold text-center mb-10">Skills</h2>
+    <div class="flex flex-col md:flex-row justify-center gap-16">
+      <div>
+        <h3 class="text-xl font-bold mb-4">Technical Skills</h3>
+        <ul class="space-y-2 text-[#92adc9]">
+          <li>Python</li><li>Java</li><li>C++</li><li>HTML & CSS</li><li>JavaScript</li><li>SQL</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-xl font-bold mb-4">Soft Skills</h3>
+        <ul class="space-y-2 text-[#92adc9]">
+          <li>Problem Solving</li><li>Teamwork</li><li>Communication</li><li>Adaptability</li><li>Time Management</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 px-6 bg-[#1a2633] text-center">
+    <h2 class="text-3xl font-bold mb-6">Contact Information</h2>
+    <p class="text-[#92adc9] mb-6">
+      Feel free to reach out via 
+      <a href="mailto:paranav" class="text-[#1380ec]">pranavbokan@gmail.com</a>
+    </p>
+    <div class="flex justify-center gap-6">
+      <a href="https://www.linkedin.com/in/pranav-bokan-951639326 " class="hover:text-[#1380ec] transition">🔗 LinkedIn</a>
+      <a href="https://github.com/pranavybokan" class="hover:text-[#1380ec] transition">🐙 GitHub</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 text-center text-[#92adc9] border-t border-[#233648]">
+    © 2025 Pranav Bokan. All rights reserved.
+  </footer>
+
+  <!-- Script for mobile menu -->
+  <script>
+    const menuBtn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle;
+    });
+  </script>
+</body>
+</html>
